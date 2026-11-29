@@ -4,10 +4,10 @@
 
    ```javascript
     export const Karen = {
-    pronouns: ["she", "her"],
-    worksAt: "BEES",
-    technologies: ["HTML", "CSS", "Javascript", "Typescript", "React.JS", "Node.JS", "SQL", "AWS"],
-    inLoveWith: ["coffee", "ice cream", "beach", "stranger things"]
+      pronouns: ["she", "her"],
+      worksAt: "BEES",
+      technologies: ["HTML", "CSS", "Javascript", "Typescript", "React.JS", "Node.JS", "SQL", "AWS"],
+      inLoveWith: ["coffee", "ice cream", "beach", "stranger things"]
     }
   
    ```
