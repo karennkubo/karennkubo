@@ -38,7 +38,7 @@ I like being the wildcard on a team: moving between front end, back end and infr
 
 ## 💬 Let's talk
 
-Want to talk about software, clean code, AI tools or a career change into tech? I'd love to hear from you.
+Want to talk about back end, front end, infrastructure, AI-assisted development or a career change into tech? I'd love to hear from you.
 
 <p align="center">
   <a href="https://www.linkedin.com/in/karen-kubo-22b929196/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
