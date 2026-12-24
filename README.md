@@ -1,67 +1,43 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="Karen Kubo, Software Engineer. Java, TypeScript, React and Node.js" width="100%">
+  <img src="assets/banner-light.svg" alt="Hello, I'm Karen Kubo, Software Engineer" width="100%">
 </picture>
 
+## 👋 Welcome
+
+I'm glad you stopped by! I'm a Software Engineer from **Campinas, Brazil**, currently at **BEES (AB InBev)**, where I help build a global e-commerce platform used across multiple countries.
+
+My path into tech started with people: I studied **Psychology** and worked as a tech recruiter before becoming a developer. That still shapes how I work. I like to listen first, write things down clearly and help teammates feel at home in a codebase.
+
+## 🌱 What I'm into right now
+
+- ☕ &nbsp;**Backend with Java**, after building web applications with React, TypeScript and Node.js
+- 🧹 &nbsp;**Clean code** that the next person can read and change with confidence
+- 🤖 &nbsp;**AI in the development environment**, making it a real part of how I engineer
+- 🤝 &nbsp;**Sharing knowledge**, through code reviews, documentation and onboarding
+
+## 🛠️ Toolbox
+
 <p align="center">
-  <a href="https://www.linkedin.com/in/karen-kubo-22b929196/">LinkedIn</a>
-  &nbsp;·&nbsp;
-  <a href="mailto:karennckubo@gmail.com">Email</a>
-  &nbsp;·&nbsp;
-  Campinas, São Paulo, Brazil
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" title="Java" width="42" height="42">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="TypeScript" title="TypeScript" width="42" height="42">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript" width="42" height="42">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" title="React" width="42" height="42">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" title="Node.js" width="42" height="42">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML" title="HTML" width="42" height="42">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS" title="CSS" width="42" height="42">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/materialui/materialui-original.svg" alt="MaterialUI" title="MaterialUI" width="42" height="42">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jest/jest-plain.svg" alt="Jest" title="Jest" width="42" height="42">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" title="Git" width="42" height="42">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" alt="Azure" title="Azure" width="42" height="42">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/argocd/argocd-original.svg" alt="ArgoCD" title="ArgoCD" width="42" height="42">&nbsp;&nbsp;
 </p>
 
-## About
+## 💬 Let's talk
 
-Software Engineer at **BEES (AB InBev)**, working on a global e-commerce platform that operates across multiple countries. I build and maintain web applications with React, TypeScript and Node.js, and I currently work on the backend with Java.
+Want to talk about software, clean code, AI tools or a career change into tech? I'd love to hear from you.
 
-I care about software quality, clear technical documentation and knowledge sharing, from code reviews to onboarding new developers.
-
-## Current focus
-
-- **Backend development in Java**, maintaining and evolving services in production
-- **Clean code**: readable, testable and easy to change
-- **AI in the development environment**: integrating AI tools into the daily engineering workflow
-
-## Tech stack
-
-| Area | Technologies |
-| --- | --- |
-| Backend | Java · Node.js · REST APIs · SQL |
-| Frontend | React · TypeScript · JavaScript · Material UI · HTML · CSS |
-| Quality | Jest · TDD · Sonar · Snyk |
-| Delivery and operations | Azure · CI/CD · ArgoCD · Helm · New Relic · Optimizely |
-| API documentation | Swagger · Stoplight · APIM |
-
-## Experience
-
-### Software Engineer · BEES (AB InBev)
-*November 2022 – Present*
-
-- Build new systems, enhance existing products and support mission-critical production applications
-- Develop reusable components and shared libraries, and refactor applications to reduce technical debt
-- Design and maintain REST APIs, service integrations and their documentation
-- Adapt the platform and its business rules to support expansion into new markets
-- Investigate production incidents as part of the on-call rotation
-- Coordinated the CMS team's deliveries and ceremonies during leadership absences
-
-### Talent Acquisition / Tech Recruiter · Feeta RH
-*March 2021 – January 2022*
-
-- Ran end-to-end recruitment for IT, Engineering, Supply Chain, Finance and Legal roles
-
-## Highlights
-
-- **CMS expansion automation:** replaced environment-specific scripts with an endpoint and configuration files, reducing operational risk and speeding up the enablement of new zones, stores and content types
-- **Knowledge transfer:** structured the technical documentation for handing the team's main system over to another team, as the primary reference
-- **Recognition:** promoted for technical performance and collaboration, received two performance awards in the same year and earned merit recognition in every eligible year
-
-## Education
-
-- **Associate Degree in Systems Analysis and Development**, Estácio (2025)
-- **Full Stack Web Development Bootcamp**, Labenu (2022)
-- **Bachelor's Degree in Psychology**, PUC-Campinas (2021)
-
-## Languages
-
-Portuguese (native) · English (advanced)
+<p align="center">
+  <a href="https://www.linkedin.com/in/karen-kubo-22b929196/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:karennckubo@gmail.com"><img src="https://img.shields.io/badge/Email-0F766E?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
