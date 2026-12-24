@@ -9,11 +9,14 @@ I'm glad you stopped by! I'm a Software Engineer from **Campinas, Brazil**, curr
 
 My path into tech started with people: I studied **Psychology** and worked as a tech recruiter before becoming a developer. That still shapes how I work. I like to listen first, write things down clearly and help teammates feel at home in a codebase.
 
-## 🌱 What I'm into right now
+## 🃏 Full stack, wherever I'm needed
 
-- ☕ &nbsp;**Backend with Java**, after building web applications with React, TypeScript and Node.js
-- 🧹 &nbsp;**Clean code** that the next person can read and change with confidence
-- 🤖 &nbsp;**AI in the development environment**, making it a real part of how I engineer
+I like being the wildcard on a team: moving between front end, back end and infrastructure, and picking up whatever the problem asks for.
+
+- 🧩 &nbsp;**Back end** with Java and Node.js, including APIs and service integrations
+- 🎨 &nbsp;**Front end** with React and TypeScript
+- ⚙️ &nbsp;**Infrastructure and operations**: deployments, observability and incident response
+- 🤖 &nbsp;**AI-assisted development**, with a critical eye on what gets shipped: readable, tested and maintainable
 - 🤝 &nbsp;**Sharing knowledge**, through code reviews, documentation and onboarding
 
 ## 🛠️ Toolbox
